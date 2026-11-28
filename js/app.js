@@ -309,7 +309,7 @@ function pintarCalendario(){
   const rango = s => {
     const a = F(s.desde), b = s.hasta ? F(s.hasta) : null;
     if (!b) return fechaLarga(a).replace(/^\w/, c => c.toUpperCase());
-    return `Del ${a.getDate()} de ${MESES[a.getMonth()]} al ${b.getDate()} de ${MESES[b.getMonth()]}`;
+    return a.getMonth() === b.getMonth() ? `Del ${a.getDate()} al ${b.getDate()} de ${MESES[b.getMonth()]}` : `Del ${a.getDate()} de ${MESES[a.getMonth()]} al ${b.getDate()} de ${MESES[b.getMonth()]}`;
   };
   const puedeAtras = new Date(y, m - 1, 1) >= new Date(ini.getFullYear(), ini.getMonth(), 1);
   const puedeAdelante = new Date(y, m + 1, 1) <= new Date(fin.getFullYear(), fin.getMonth(), 1);
@@ -349,6 +349,8 @@ async function mostrar(){
   }
   vista.innerHTML = html;
   document.querySelectorAll('.menu a').forEach(a => { if (a.dataset.sec === sec) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); });
+  const activo = document.querySelector('.menu a[aria-current=page]');
+  if (activo) { const m = activo.parentElement; m.scrollLeft = activo.offsetLeft - (m.clientWidth - activo.clientWidth) / 2; }
   const titulos = { '':'', temario:'Temario', audiciones:'Audiciones', 'saber-mas':'Para saber más', glosario:'Glosario', fechas:'Fechas' };
   document.title = (titulos[sec] ? titulos[sec] + ' · ' : '') + 'Alumnos de Alba';
   enlacesEscuelas();
