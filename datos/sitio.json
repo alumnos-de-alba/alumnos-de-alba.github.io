@@ -1,0 +1,185 @@
+{
+  "curso": {
+    "inicio": "2026-09-14",
+    "fin": "2027-06-15",
+    "clases": [
+      {
+        "tipo": "lenguaje",
+        "nombre": "Lenguaje musical",
+        "diaSemana": 2,
+        "desde": "2026-09-15",
+        "hasta": "2027-06-15",
+        "hora": "19:30",
+        "horaFin": "21:30"
+      },
+      {
+        "tipo": "saxo",
+        "nombre": "Saxofón",
+        "diaSemana": 4,
+        "desde": "2026-09-17",
+        "hasta": "2027-06-10",
+        "hora": "20:30",
+        "horaFin": "21:30"
+      }
+    ]
+  },
+  "diasSenalados": [
+    {
+      "desde": "2026-10-12",
+      "tipo": "sinclase",
+      "titulo": "Fiesta Nacional",
+      "detalle": "No hay clase."
+    },
+    {
+      "desde": "2026-11-02",
+      "tipo": "sinclase",
+      "titulo": "Festivo",
+      "detalle": "No hay clase."
+    },
+    {
+      "desde": "2026-11-09",
+      "tipo": "sinclase",
+      "titulo": "Festivo (la Almudena)",
+      "detalle": "No hay clase."
+    },
+    {
+      "desde": "2026-11-23",
+      "hasta": "2026-11-27",
+      "tipo": "actividad",
+      "titulo": "Semana de la Música (Santa Cecilia)",
+      "detalle": "Actividad de los pósits: cada alumno deja su canción preferida y lo que le hace sentir.",
+      "enlace": "ficha-santa-cecilia"
+    },
+    {
+      "desde": "2026-12-01",
+      "tipo": "examen",
+      "titulo": "Examen de teoría, 1.ª evaluación",
+      "detalle": "Unidades 1 a 5. Ficha individual con ejercicios parecidos a los de clase. La asistencia es obligatoria."
+    },
+    {
+      "desde": "2026-12-07",
+      "hasta": "2026-12-08",
+      "tipo": "sinclase",
+      "titulo": "Festivo",
+      "detalle": "No hay clase el martes 8."
+    },
+    {
+      "desde": "2026-12-23",
+      "hasta": "2027-01-06",
+      "tipo": "sinclase",
+      "titulo": "Vacaciones de Navidad",
+      "detalle": "Vuelta a clase el martes 12 de enero."
+    },
+    {
+      "desde": "2027-01-07",
+      "hasta": "2027-01-08",
+      "tipo": "sinclase",
+      "titulo": "Días no lectivos",
+      "detalle": "No hay clase de saxofón el jueves 7."
+    },
+    {
+      "desde": "2027-03-19",
+      "tipo": "sinclase",
+      "titulo": "Día no lectivo (San José)",
+      "detalle": "No hay clase."
+    },
+    {
+      "desde": "2027-03-20",
+      "hasta": "2027-03-28",
+      "tipo": "sinclase",
+      "titulo": "Vacaciones de Semana Santa",
+      "detalle": "Vuelta a clase el martes 30 de marzo."
+    },
+    {
+      "desde": "2027-06-15",
+      "tipo": "actividad",
+      "titulo": "Último día de curso",
+      "detalle": "¡Buen verano!"
+    }
+  ],
+  "fichas": [
+    {
+      "slug": "la-fisica-de-las-notas",
+      "tema": "El sonido",
+      "origen": "Ampliación de clase",
+      "resumen": "El viaje de una nota de la tecla al oído y por qué el piano tiene 12 teclas por octava."
+    },
+    {
+      "slug": "generos-musicales-y-compases",
+      "tema": "Ritmo y compás",
+      "origen": "Ampliación de clase",
+      "resumen": "Qué géneros van en 2/4, 3/4, 4/4 y otros compases, con canciones para escucharlos."
+    },
+    {
+      "slug": "la-sincopa",
+      "tema": "Ritmo y compás",
+      "origen": "Ampliación de clase",
+      "resumen": "Qué es la síncopa, en qué se diferencia del contratiempo y dónde se escucha."
+    },
+    {
+      "slug": "escalas-para-principiantes",
+      "tema": "Notas y escalas",
+      "origen": "Ampliación de clase",
+      "resumen": "Escalas, tonos y semitonos, do mayor y la jerarquía de las notas, contado desde cero."
+    },
+    {
+      "slug": "danza-macabra",
+      "tema": "Obras y compositores",
+      "origen": "Ampliación de clase",
+      "resumen": "Saint-Saëns, su Danza macabra y el poema sinfónico."
+    },
+    {
+      "slug": "los-marineritos-de-la-gran-via",
+      "tema": "Obras y compositores",
+      "origen": "Por curiosidad",
+      "resumen": "La mazurca de La Gran Vía, la obra que tocó el curso el año pasado."
+    },
+    {
+      "slug": "la-orquesta-sinfonica",
+      "tema": "Instrumentos",
+      "origen": "Por curiosidad",
+      "resumen": "Cómo se organiza una orquesta, todos sus instrumentos y cómo leer su partitura."
+    },
+    {
+      "slug": "instrumentos-transpositores",
+      "tema": "Instrumentos",
+      "origen": "Por curiosidad",
+      "resumen": "Por qué el Do del saxo o del clarinete no suena como el Do del piano.",
+      "saxo": true
+    },
+    {
+      "slug": "historia-de-la-notacion-musical",
+      "tema": "Historia y cultura",
+      "origen": "Por curiosidad",
+      "resumen": "De las tablillas de Mesopotamia a la partitura moderna."
+    },
+    {
+      "slug": "santa-cecilia",
+      "tema": "Historia y cultura",
+      "origen": "Por curiosidad",
+      "resumen": "Quién fue la patrona de los músicos y por qué lo es."
+    },
+    {
+      "slug": "ligaduras-y-articulacion",
+      "tema": "Rincón del saxo",
+      "origen": "Por curiosidad",
+      "resumen": "Qué son las ligaduras, cómo se tocan en el saxo y ejercicios para practicarlas."
+    }
+  ],
+  "novedades": [
+    {
+      "fecha": "2026-11-28",
+      "texto": "Abrimos la web con el temario de las 11 primeras clases, 4 audiciones, 11 fichas para saber más y el glosario.",
+      "enlace": "inicio"
+    },
+    {
+      "fecha": "2026-11-27",
+      "texto": "Examen de teoría de la 1.ª evaluación el martes 1 de diciembre.",
+      "enlace": "fechas"
+    }
+  ],
+  "enlaces": {
+    "escuelas": "https://www.madrid.es/portales/munimadrid/es/Inicio/Igualdad-y-diversidad/Escuelas-Municipales-de-Musica-y-Danza/?vgnextfmt=default&vgnextoid=5e62d16aad6ba010VgnVCM10000026205a0aRCRD&vgnextchannel=c426c05098535510VgnVCM1000008a4a900aRCRD",
+    "faltas": "https://forms.cloud.microsoft/e/wnuPedGNGM"
+  }
+}

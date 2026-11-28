@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alumnos de Alba</title>
+<meta name="description" content="Web de los alumnos de lenguaje musical de la Escuela Municipal de Música Manuel Vázquez Montalbán (Madrid). Web no oficial.">
+<link rel="icon" type="image/png" sizes="32x32" href="img/logo/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="img/logo/favicon-48.png">
+<link rel="apple-touch-icon" href="img/logo/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header class="cabecera">
+  <a class="marca" href="#inicio" aria-label="Alumnos de Alba, portada">
+    <img src="img/logo/logo-alba-blanco-peq.png" alt="" width="46" height="56">
+    <span>Alumnos de Alba S.</span>
+  </a>
+  <nav class="menu scroll" aria-label="Secciones">
+    <a href="#temario" data-sec="temario">Temario</a>
+    <a href="#audiciones" data-sec="audiciones">Audiciones</a>
+    <a href="#saber-mas" data-sec="saber-mas">Para saber más</a>
+    <a href="#glosario" data-sec="glosario">Glosario</a>
+    <a href="#fechas" data-sec="fechas">Fechas</a>
+  </nav>
+</header>
+
+<main id="vista" tabindex="-1">
+  <p class="cargando">Cargando…</p>
+</main>
+
+<footer class="pie">
+  <img src="img/logo/logo-horizontal-blanco.png" alt="Logo: oso con clave de sol y siete estrellas, Manuel Vázquez Montalbán" width="236" height="91">
+  <div>
+    <p><strong>Web hecha por alumnos. No es la web oficial de la escuela.</strong></p>
+    <p>Las fechas oficiales son las de la escuela y Aula Virtual. Si algo no coincide, manda lo que diga la escuela.</p>
+    <p><a id="enlace-faltas" href="#">Justificar faltas de asistencia (formulario de la escuela)</a> · <a id="enlace-escuelas" href="#">Escuelas Municipales de Música y Danza de Madrid</a></p>
+  </div>
+</footer>
+
+<script src="js/vendor/marked.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
