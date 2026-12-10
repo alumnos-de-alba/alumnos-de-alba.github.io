@@ -64,6 +64,18 @@
       "detalle": "No hay clase el martes 8."
     },
     {
+      "desde": "2026-12-15",
+      "tipo": "actividad",
+      "titulo": "Amigo invisible musical",
+      "detalle": "Trae en un papel (a mano o a ordenador) una canción de regalo con este formato: «A mi amigo invisible: (nombre) · Te regalo: (título de la canción) · De: (grupo, cantante o compositor) · La he elegido por…». Al llegar, dejamos los papeles de forma anónima en una bolsita, los repartimos al azar y escuchamos juntos cada canción (o un fragmento)."
+    },
+    {
+      "desde": "2026-12-22",
+      "tipo": "concierto",
+      "titulo": "Concierto de Navidad de la Banda",
+      "detalle": "Último martes antes de las vacaciones: bajamos con Alba a disfrutar del concierto de Navidad de nuestros compañeros de la Banda."
+    },
+    {
       "desde": "2026-12-23",
       "hasta": "2027-01-06",
       "tipo": "sinclase",
@@ -167,6 +179,11 @@
     }
   ],
   "novedades": [
+    {
+      "fecha": "2026-12-10",
+      "texto": "Amigo invisible musical el martes 15 de diciembre: trae tu canción de regalo. El martes 22 bajamos al concierto de Navidad de la Banda.",
+      "enlace": "fechas"
+    },
     {
       "fecha": "2026-11-28",
       "texto": "Abrimos la web con el temario de las 11 primeras clases, 4 audiciones, 11 fichas para saber más y el glosario.",
