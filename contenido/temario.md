@@ -3,6 +3,12 @@
 Cada sección «## Clase N · fecha» es una ficha. La web las muestra de la más reciente a la más antigua.
 Para añadir una clase nueva, copia una sección, pégala arriba del todo y cambia el contenido.
 
+## Clase 12 · Martes 1 de diciembre de 2026
+- **En clase:** examen de teoría de la 1.ª evaluación (unidades 1 a 5).
+- **Sin tarea:** esta semana no hay tarea.
+- **Martes 8 de diciembre:** festivo, no hubo clase.
+- **Próxima clase (martes 15):** amigo invisible musical. Las instrucciones están en [Fechas](#fechas).
+
 ## Clase 11 · Martes 24 de noviembre de 2026
 - **En clase (libro):** teoría de las unidades 4 y 5; unidad 5: ritmos 1 y 2 y lección 1.
 - **Fuera del libro:** empezamos la canción popular «Binbili, Bonbolo», una canción de cuna vasca. Primero sacamos el ritmo con un dictado. Seguiremos con ella en las próximas clases.
