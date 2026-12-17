@@ -159,7 +159,7 @@ async function vInicio(){
           <p class="sub">Lenguaje musical · Escuela Municipal de Música Manuel Vázquez Montalbán · Curso 2026-2027</p>
           <p class="bienvenida">Saxos, clarinetes, flautas, acordeones y voces: somos un grupo de amantes de la música que comparte cada semana un rato para aprender juntos. Esta es nuestra libreta común, para repasar las clases y no perdernos ninguna fecha.</p>
         </div>
-        <figure class="ilustracion"><picture><source srcset="img/portada.webp" type="image/webp"><img src="img/portada.jpg" width="1600" height="1132" alt="Balcón tocado, pintura de Diego Dedablio: un grupo de músicos con guitarra, piano, teclado, panderetas y una cantante"></picture><figcaption><i>Balcón tocado</i> (2024) · Diego Dedablio</figcaption></figure>
+        <figure class="ilustracion"><picture><source srcset="img/portada-grupo.webp" type="image/webp"><img src="img/portada-grupo.jpg" width="1600" height="900" alt="Foto del grupo de lenguaje musical en la escuela, con saxofón, flautas, clarinete, acordeón y partituras de canto"></picture></figure>
       </div>
     </section>
     <div class="proxima">${tarjeta}</div>
