@@ -3,11 +3,15 @@
 Cada sección «## Clase N · fecha» es una ficha. La web las muestra de la más reciente a la más antigua.
 Para añadir una clase nueva, copia una sección, pégala arriba del todo y cambia el contenido.
 
+## Clase 13 · Martes 15 de diciembre de 2026
+- **En clase:** ¡fiesta de Navidad! Celebramos el amigo invisible musical: cada uno sacó de la bolsita una canción regalada y la escuchamos todos juntos. Lo acompañamos con los caramelos que trajo Ququ y con los roscones de Reyes y los regalitos que trajo Eli.
+- **Cantamos:** el villancico «Tumbe, tumbe, tu», y hasta compusimos nuestras propias letras sobre su melodía. [Letra del villancico](https://yolanda.ning.com/group/villancicos/forum/topics/villancico-tumbe-tum)
+- **Próximo martes (22):** bajamos al concierto de Navidad de la Banda. Más en [Fechas](#fechas).
+
 ## Clase 12 · Martes 1 de diciembre de 2026
-- **En clase:** examen de teoría de la 1.ª evaluación (unidades 1 a 5).
-- **Sin tarea:** esta semana no hay tarea.
+- **En clase:** examen de teoría de la 1.ª evaluación (unidades 1 a 5). Esa semana no hubo tarea.
 - **Martes 8 de diciembre:** festivo, no hubo clase.
-- **Próxima clase (martes 15):** amigo invisible musical. Las instrucciones están en [Fechas](#fechas).
+- **Tarea:** ⭐ Unidad 5: lecciones y ritmo. Así dejamos completas las 5 unidades antes de vacaciones.
 
 ## Clase 11 · Martes 24 de noviembre de 2026
 - **En clase (libro):** teoría de las unidades 4 y 5; unidad 5: ritmos 1 y 2 y lección 1.
